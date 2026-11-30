@@ -1,0 +1,193 @@
+/* Basic Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #173d29;
+    background-color: #fffefa;
+}
+
+/* Navigation Bar */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+}
+
+.logo h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.logo p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #777;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #245d3c;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #078449;
+}
+
+.join {
+    background-color: #078449;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Heading Banner */
+.banner {
+    text-align: center;
+    padding: 10px 20px 75px;
+    border-bottom: 5px solid #17652e;
+
+    background:
+        linear-gradient(rgba(226, 244, 223, 0.55),
+                        rgba(226, 244, 223, 0.55)),
+        url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.banner h1 {
+    font-size: 38px;
+    margin: 10px 0 20px;
+}
+
+.banner p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #283b2d;
+}
+
+/* Guidelines Section */
+.guidelines {
+    display: flex;
+    gap: 35px;
+    padding: 25px 5%;
+    background:
+        linear-gradient(to right,
+        #d5f2c9, #fffefa 12%, #fffefa 90%, #e4f3d9);
+}
+
+.column {
+    width: 50%;
+}
+
+/* Each Guideline */
+.item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 20px;
+    min-height: 110px;
+}
+
+.item img {
+    width: 120px;
+    height: 105px;
+    object-fit: contain;
+    border-radius: 12px;
+    background-color: #f0f5e9;
+    padding: 5px;
+}
+
+.item h2 {
+    color: #111;
+    font-size: 25px;
+    margin: 5px 0 12px;
+}
+
+.item p {
+    color: #333;
+    font-size: 17px;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 15px;
+    padding: 12px;
+    background-color: #064c25;
+    color: white;
+    font-size: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .guidelines {
+        flex-direction: column;
+    }
+
+    .column {
+        width: 100%;
+    }
+
+    footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 500px) {
+    .item img {
+        width: 85px;
+        height: 85px;
+    }
+
+    .item h2 {
+        font-size: 20px;
+    }
+
+    .item p {
+        font-size: 15px;
+    }
+
+    .banner h1 {
+        font-size: 30px;
+    }
+}

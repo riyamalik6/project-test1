@@ -1,0 +1,371 @@
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', serif;
+    background-color: #fffefa;
+    color: #174b31;
+}
+
+/* Navigation Bar */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+}
+
+.logo h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.logo p {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: #777;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #245d3c;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #159451;
+}
+
+.join-button {
+    background-color: #078449;
+    color: white;
+    padding: 14px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    margin: 5px 15px 30px;
+    padding: 15px 25px;
+
+    background:
+        linear-gradient(rgba(255,255,255,0.75),
+        rgba(255,255,255,0.75)),
+        url("https://images.unsplash.com/photo-1542601906990-b4d3fb778b09");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    min-height: 350px;
+}
+
+.hero-text {
+    width: 43%;
+    text-align: center;
+}
+
+.tagline {
+    font-weight: bold;
+    font-size: 17px;
+    color: #276a32;
+    text-align: left;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.25;
+    color: #17291d;
+    text-shadow: 2px 2px 4px #aaa;
+}
+
+.hero-text p {
+    color: #9b9b53;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.volunteer-button {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 14px 30px;
+    background-color: #078449;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 30px;
+}
+
+.volunteer-button:hover,
+.join-button:hover {
+    background-color: #056638;
+}
+
+.hero-image {
+    width: 53%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 295px;
+    object-fit: cover;
+    border-radius: 75px 45px 75px 45px;
+}
+
+/* RSVP Section */
+.rsvp {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 0 30px 35px;
+}
+
+/* Left Side: Benefits */
+.benefits {
+    width: 55%;
+    padding: 0 10px;
+}
+
+.benefits h2 {
+    font-size: 30px;
+    color: #087744;
+}
+
+.intro {
+    color: #786d62;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 30px 0;
+}
+
+.benefit-item img {
+    width: 110px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.benefit-item h3 {
+    color: #161616;
+    font-size: 25px;
+    margin: 0 0 12px;
+}
+
+.benefit-item p {
+    color: #755c55;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.quote {
+    color: #d5a6a9;
+    font-size: 17px;
+    font-style: italic;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* Registration Form */
+.form-box {
+    width: 42%;
+    padding: 25px;
+    border: 1px solid #49614f;
+    border-radius: 45px;
+
+    background:
+        linear-gradient(rgba(255,255,255,0.78),
+        rgba(255,255,255,0.78)),
+        url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.form-box h2 {
+    color: #087744;
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.required-note {
+    color: #a76e78;
+    font-size: 16px;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #171717;
+    font-weight: bold;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    padding: 12px;
+    border: 1px solid #555;
+    background-color: rgba(255,255,255,0.55);
+}
+
+/* Full-width Form Fields */
+.form-box input[type="text"],
+.form-box input[type="email"],
+.form-box input[type="tel"],
+.form-box input[type="date"],
+.form-box select,
+.form-box textarea {
+    width: 100%;
+}
+
+.form-box input:focus,
+.form-box textarea:focus,
+.form-box select:focus {
+    outline: 2px solid #248453;
+}
+
+/* Participants Dropdown */
+.form-box .inline-label {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.form-box .small-select {
+    width: auto;
+    padding: 3px;
+}
+
+/* Volunteer Activities */
+.help-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.help-options label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0;
+    font-size: 14px;
+}
+
+.help-options input {
+    padding: 0;
+}
+
+/* Additional Message */
+.form-box textarea {
+    height: 75px;
+    resize: vertical;
+}
+
+/* Register Button */
+.submit-button {
+    margin-top: 15px;
+    padding: 12px 22px;
+    background-color: #078449;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #056638;
+}
+
+/* Footer */
+footer {
+    margin: 0 15px 15px;
+    padding: 12px;
+    text-align: center;
+    color: #173c29;
+
+    background:
+        linear-gradient(rgba(255,255,255,0.72),
+        rgba(255,255,255,0.72)),
+        url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05");
+
+    background-size: cover;
+    background-position: center;
+}
+
+footer h2 {
+    font-size: 28px;
+    margin: 5px 0 15px;
+}
+
+footer p {
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    header {
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-text,
+    .hero-image {
+        width: 100%;
+    }
+
+    .rsvp {
+        flex-direction: column;
+    }
+
+    .benefits,
+    .form-box {
+        width: 100%;
+    }
+}
