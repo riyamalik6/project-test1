@@ -1,5 +1,6 @@
-@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+@media screen and (max-width: 480px){
 body{
     
     font-family: 'Poppins', sans-serif;
@@ -15,6 +16,8 @@ body{
     object-fit: cover;
 
 }
+
+
 nav{
     display: flex;
     flex-direction: row;
@@ -112,7 +115,7 @@ span{
 .btn{
     
    color: white;
-   background-color: #006341;
+   background-color:lightgreen;
    font-size: medium;
    border-color:white;
    
@@ -136,4 +139,4 @@ span{
 }
 .button-2:hover{
     transform: scale(1.03);
-}
+}}

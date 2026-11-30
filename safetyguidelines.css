@@ -2,6 +2,7 @@
 * {
     box-sizing: border-box;
 }
+@media screen and (max-width: 480px){
 
 body {
     margin: 0;
@@ -190,4 +191,4 @@ footer {
     .banner h1 {
         font-size: 30px;
     }
-}
+}}

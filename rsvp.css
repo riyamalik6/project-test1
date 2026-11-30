@@ -2,7 +2,7 @@
 * {
     box-sizing: border-box;
 }
-
+@media screen and (max-width: 480px){
 body {
     margin: 0;
     font-family: Georgia, 'Times New Roman', serif;
@@ -368,4 +368,4 @@ footer p {
     .form-box {
         width: 100%;
     }
-}
+}}
