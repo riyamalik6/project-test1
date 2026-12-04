@@ -112,20 +112,13 @@ span{
     flex-direction:row;
     gap:10px
 }
-.btn{
-    
-   color: white;
-   background-color:darkgreen;
-   font-size: medium;
-   border-color:white;
-   
-   border-radius: 7px;
-   padding: 3px 3px 4px 4px ;
-   box-sizing: inherit;
-}
-.btn:hover{
-    transform: translate(-2px);
-    box-shadow: 0 6px 20px rgba(46,125,50,0.4);
+
+.join {
+    background-color: #078449;
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    border-radius: 5px;
 }
 .button-2{
     font-weight: 700;
