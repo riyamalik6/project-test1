@@ -112,14 +112,15 @@ span{
     flex-direction:row;
     gap:10px
 }
-
-.join {
+.join-button {
     background-color: #078449;
     color: white;
-    padding: 12px;
-    text-decoration: none;
+    padding: 14px 12px;
     border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
 }
+
 .button-2{
     font-weight: 700;
     color: #006341;

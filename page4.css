@@ -73,12 +73,13 @@ nav{
     text-decoration: none;
 
 }
-.join {
+.join-button {
     background-color: #078449;
     color: white;
-    padding: 12px;
-    text-decoration: none;
+    padding: 14px 12px;
     border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
 }
 .hero-section{
     margin-top: 150px;
