@@ -57,12 +57,13 @@ nav a:hover {
     color: #078449;
 }
 
-.join {
+.join-button {
     background-color: #078449;
     color: white;
-    padding: 12px;
-    text-decoration: none;
+    padding: 14px 12px;
     border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
 }
 
 /* Heading Banner */
